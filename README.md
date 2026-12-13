@@ -2,6 +2,13 @@
 🔭 I’m currently working on: Building full-stack web applications and open-source contributions.<br>👯 I’m looking to collaborate on: Interesting web development projects and AI/Data engineering tools.<br>🌱 I’m currently learning: Advanced Data Structures & Algorithms (DSA) and honing my full-stack skills.<br>💬 Ask me about: Python, C++, MERN stack development, or UI/UX design.<br>⚡ Fun fact: I can balance optimizing complex code logic with hitting a boxing bag at the gym.
 
 
+## 🚀 Upcoming Projects:
+- 🗓️ **Event Detector** – ek website jo India ke AWS, hackathon aur student tech events track karegi (online + offline), alerts ke saath, taaki koi event miss na ho.
+- 🪟 **Multi AI Window** – split-view app jisme har AI ka apna browser pane hoga; ek message sabko ek saath bhejo aur sabke answers side-by-side compare karo.
+- 🐝 **Jewel** – developer crawler/scraper tool, jewel wasp ke lifecycle (hunt → sting → egg → larva → emergence) se inspired.
+
+
+
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dev.vivan21) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/vishesh-aggarwal217) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@Vivan) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/u/Purple-Focus-5143) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@Vaggarwal2107) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@ArisewithVivan) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:visheshaggarwalindia@gmail.com) 
 
