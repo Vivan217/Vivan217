@@ -1,0 +1,16 @@
+{
+ "username":"Vivan217","name":"VIVAN","role":"BCA student building AI tools and shipping them","location":"Ranchi, India",
+ "about":[
+  ["opened PR #7347 on sipyourdrink-ltd/bernstein","Nov 2026"],
+  ["practising DSA in Python (C++ background)","ongoing"],
+  ["built TenderIQ at the IdeaToImpact hackathon","Aug 2026"],
+  ["launched DevDossier on Product Hunt","shipped"],
+  ["init: BCA at Usha Martin University, Ranchi","start"]],
+ "stack":["Python","C++","JavaScript","TypeScript","React","FastAPI","Supabase","Google Cloud","Git","Postman"],
+ "projects":[
+  {"name":"DevDossier","link":"https://code-narrate-card.lovable.app","text":"AI-powered GitHub portfolio generator","lang":"TypeScript","tags":["Supabase","Razorpay"]},
+  {"name":"TenderIQ","link":"https://github.com/Vivan217?tab=repositories","text":"Government tender eligibility checker","lang":"Python","tags":["AI","rule engine"]},
+  {"name":"Voice RAG","link":"https://github.com/Vivan217?tab=repositories","text":"Voice Q&A in Hindi, Tamil and Telugu","lang":"Python","tags":["FAISS","Sarvam"]},
+  {"name":"Mini Cursor","link":"https://github.com/Vivan217?tab=repositories","text":"AI code editor in the browser","lang":"Python","tags":["FastAPI","Monaco"]}],
+ "links":{"GitHub":"https://github.com/Vivan217","LinkedIn":"https://linkedin.com/in/vishesh-aggarwal217","Instagram":"https://instagram.com/dev.vivan21","Email":"visheshaggarwalindia@gmail.com","X":"https://x.com/Vaggarwal2107","YouTube":"https://youtube.com/@ArisewithVivan","Medium":"https://medium.com/@Vivan","Reddit":"https://reddit.com/user/Purple-Focus-5143"}
+}

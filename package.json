@@ -1,0 +1,2 @@
+{"type":"module","private":true,"scripts":{"fetch":"node profile/fetch.mjs","render":"node profile/render.mjs"},
+"dependencies":{"@fontsource/jetbrains-mono":"5.2.8","sharp":"0.34.5","simple-icons":"16.0.0","subset-font":"2.4.0"}}
